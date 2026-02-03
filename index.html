@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kuimba Shiri Bird Park – Zimbabwe's premier avian sanctuary on Lake Chivero.">
+    <title>Kuimba Shiri | Zimbabwe's Premier Avian Sanctuary</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- SVG Icon Definitions -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+        <!-- Bird/Eagle Icon -->
+        <symbol id="icon-eagle" viewBox="0 0 24 24">
+            <path
+                d="M22 3.5l-2.5 2.5L17 4.5 14.5 7 12 5.5 9.5 8 7 6.5 4.5 9 2 7.5V12c0 5.5 4.5 10 10 10s10-4.5 10-10V3.5zM12 20c-4.4 0-8-3.6-8-8v-1.5l1.5 1 2.5-2.5 2.5 1.5L13 8l2.5 2.5 2.5-1.5 2.5 2.5 1.5-1.5V12c0 4.4-3.6 8-8 8z" />
+            <circle cx="9" cy="14" r="1.5" />
+            <path d="M15 16c0 1.1-.9 2-2 2h-2c-1.1 0-2-.9-2-2" />
+        </symbol>
+        <!-- Graduation/Education Icon -->
+        <symbol id="icon-education" viewBox="0 0 24 24">
+            <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z" />
+            <path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z" />
+        </symbol>
+        <!-- Globe/Release Icon -->
+        <symbol id="icon-globe" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5" />
+            <path d="M2 12h20M12 2c2.5 2.5 4 5.5 4 10s-1.5 7.5-4 10c-2.5-2.5-4-5.5-4-10s1.5-7.5 4-10z" fill="none"
+                stroke="currentColor" stroke-width="1.5" />
+        </symbol>
+        <!-- Bed/Accommodation Icon -->
+        <symbol id="icon-bed" viewBox="0 0 24 24">
+            <path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3z" />
+            <path d="M19 7h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z" />
+        </symbol>
+        <!-- Sunrise/View Icon -->
+        <symbol id="icon-sunrise" viewBox="0 0 24 24">
+            <path
+                d="M12 2v3M4.22 10.22l2.12 2.12M1 18h3M20 18h3M19.78 10.22l-2.12 2.12M12 7c-3.87 0-7 3.13-7 7h14c0-3.87-3.13-7-7-7z"
+                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M2 21h20" stroke="currentColor" stroke-width="1.5" />
+        </symbol>
+        <!-- Utensils/Dining Icon -->
+        <symbol id="icon-dining" viewBox="0 0 24 24">
+            <path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7z" />
+            <path d="M16 6v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z" />
+        </symbol>
+        <!-- Tent/Campsite Icon -->
+        <symbol id="icon-tent" viewBox="0 0 24 24">
+            <path d="M12 2L2 22h20L12 2zm0 5.5l6.5 12.5h-3.25L12 14l-3.25 6H5.5L12 7.5z" />
+        </symbol>
+        <!-- Location Pin Icon -->
+        <symbol id="icon-location" viewBox="0 0 24 24">
+            <path
+                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+        </symbol>
+        <!-- Phone Icon -->
+        <symbol id="icon-phone" viewBox="0 0 24 24">
+            <path
+                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+        </symbol>
+        <!-- Email Icon -->
+        <symbol id="icon-email" viewBox="0 0 24 24">
+            <path
+                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+        </symbol>
+        <!-- Clock Icon -->
+        <symbol id="icon-clock" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5" />
+            <path d="M12 6v6l4 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </symbol>
+        <!-- Leaf/Eco Icon -->
+        <symbol id="icon-leaf" viewBox="0 0 24 24">
+            <path
+                d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z" />
+        </symbol>
+        <!-- Peace/Dove Icon -->
+        <symbol id="icon-peace" viewBox="0 0 24 24">
+            <path
+                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+        </symbol>
+        <!-- Film/Documentary Icon -->
+        <symbol id="icon-film" viewBox="0 0 24 24">
+            <path
+                d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z" />
+        </symbol>
+        <!-- Water/RAMSAR Icon -->
+        <symbol id="icon-water" viewBox="0 0 24 24">
+            <path
+                d="M12 2c-5.33 4.55-8 8.48-8 11.8 0 4.98 3.8 8.2 8 8.2s8-3.22 8-8.2c0-3.32-2.67-7.25-8-11.8zm0 18c-3.35 0-6-2.57-6-6.2 0-2.34 1.95-5.44 6-9.14 4.05 3.7 6 6.79 6 9.14 0 3.63-2.65 6.2-6 6.2z" />
+            <path d="M12 12.5c-1.84 0-3.5 1.06-3.5 2.5s1.66 2.5 3.5 2.5 3.5-1.06 3.5-2.5-1.66-2.5-3.5-2.5z" />
+        </symbol>
+        <!-- Music/Soundscape Icon -->
+        <symbol id="icon-music" viewBox="0 0 24 24">
+            <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
+        </symbol>
+    </svg>
+
+    <!-- Soundscape Toggle -->
+    <div class="soundscape-toggle" id="soundscapeToggle">
+        <svg class="icon">
+            <use href="#icon-music" />
+        </svg>
+        <span class="soundscape-label">Soundscape</span>
+    </div>
+
+    <!-- Floating CTA -->
+    <a href="#booking" class="floating-cta" id="floatingCta">
+        <span>Reserve Your Experience</span>
+        <span class="cta-arrow">→</span>
+    </a>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <a href="#" class="nav__logo">
+                <span class="logo-text">Kuimba Shiri</span>
+                <span class="logo-tagline">Bird Sanctuary</span>
+            </a>
+            <ul class="nav__menu" id="navMenu">
+                <li><a href="#sanctuary" class="nav__link">The Sanctuary</a></li>
+                <li><a href="#experience" class="nav__link">Experiences</a></li>
+                <li><a href="#stay" class="nav__link">The Stay</a></li>
+                <li><a href="#conservation" class="nav__link">Conservation</a></li>
+            </ul>
+            <div class="nav__actions">
+                <a href="#booking" class="nav__cta">Book Now</a>
+                <button class="nav__toggle" id="navToggle"><span></span><span></span><span></span></button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero__video-overlay"></div>
+        <img src="Kuimba%20Shiri%20Bird%20Park%20%E2%80%93%20Zimbabwe%E2%80%99s%20World%20Famous%20Bird%20Sanctuary_files/Kuimba_Shiri_Bird_Park_lakescape_notext_1800pix.jpg"
+            alt="Lake Chivero" class="hero__background">
+        <div class="hero__content">
+            <p class="hero__subtitle">Est. 1994 · Lake Chivero, Zimbabwe</p>
+            <h1 class="hero__title">Where Birds<br><span>Sing Freedom</span></h1>
+            <p class="hero__description">Discover the harmony of Zimbabwe's avian wonders at our lakeside sanctuary.</p>
+            <div class="hero__actions">
+                <a href="#experience" class="btn btn--primary">Begin Your Journey</a>
+                <a href="#sanctuary" class="btn btn--ghost">Explore the Sanctuary</a>
+            </div>
+        </div>
+        <div class="hero__badges">
+            <div class="eco-badge">
+                <svg class="badge-icon">
+                    <use href="#icon-leaf" />
+                </svg>
+                <span>RAMSAR Protected</span>
+            </div>
+            <div class="eco-badge">
+                <svg class="badge-icon">
+                    <use href="#icon-peace" />
+                </svg>
+                <span>Peace Park</span>
+            </div>
+        </div>
+        <div class="hero__scroll"><span>Discover</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Dashboard -->
+    <section class="dashboard" id="dashboard">
+        <div class="container">
+            <div class="dashboard__grid">
+                <div class="dashboard__stat"><span class="stat-number" data-count="450">0</span><span
+                        class="stat-label">Species Protected</span></div>
+                <div class="dashboard__stat"><span class="stat-number" data-count="1200">0</span><span
+                        class="stat-label">Birds Rehabilitated</span></div>
+                <div class="dashboard__stat"><span class="stat-number" data-count="30">0</span><span
+                        class="stat-label">Years of Conservation</span></div>
+                <div class="dashboard__stat dashboard__featured"><span class="stat-label-featured">Bird of the
+                        Day</span><span class="stat-bird">African Fish Eagle</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sanctuary Section -->
+    <section class="sanctuary" id="sanctuary">
+        <div class="container">
+            <div class="section-header"><span class="section-tag">The Sanctuary</span>
+                <h2 class="section-title">Elite Avian<br>Rehabilitation</h2>
+            </div>
+            <div class="sanctuary__grid">
+                <div class="sanctuary__image">
+                    <img src="Kuimba%20Shiri%20Bird%20Park%20%E2%80%93%20Zimbabwe%E2%80%99s%20World%20Famous%20Bird%20Sanctuary_files/Kuimba_Shiri_Bird_Park_1-300x300.jpg"
+                        alt="Gary Stafford">
+                    <div class="image-caption"><span>Gary Stafford</span><span>Founder & Master Falconer</span></div>
+                </div>
+                <div class="sanctuary__content">
+                    <h3>A Legacy of Wings</h3>
+                    <p>Founded in 1994 by conservationist Gary Stafford, Kuimba Shiri—meaning "Singing Birds" in
+                        Shona—has grown to become Africa's largest collection of indigenous birds.</p>
+                    <blockquote>"Let us remember that animals are not mere resources. They are splendid beings in their
+                        own right."</blockquote>
+                    <div class="sanctuary__features">
+                        <div class="feature">
+                            <svg class="feature-icon">
+                                <use href="#icon-eagle" />
+                            </svg>
+                            <h4>Raptor Rehabilitation</h4>
+                        </div>
+                        <div class="feature">
+                            <svg class="feature-icon">
+                                <use href="#icon-education" />
+                            </svg>
+                            <h4>Educational Programs</h4>
+                        </div>
+                        <div class="feature">
+                            <svg class="feature-icon">
+                                <use href="#icon-globe" />
+                            </svg>
+                            <h4>Release to Wild</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header section-header--center"><span class="section-tag">Curated Encounters</span>
+                <h2 class="section-title">Immersive Experiences</h2>
+            </div>
+            <div class="experience__grid">
+                <div class="experience-card experience-card--large">
+                    <img src="Kuimba%20Shiri%20Bird%20Park%20%E2%80%93%20Zimbabwe%E2%80%99s%20World%20Famous%20Bird%20Sanctuary_files/Kuimba_Shiri_Bird_Park_sunset_cruise-300x300.jpg"
+                        alt="Sunset Cruise">
+                    <div class="experience-card__content">
+                        <span class="experience-tag">Signature</span>
+                        <h3>Golden Hour Lake Cruise</h3>
+                        <p>Glide across Lake Chivero as the African sun paints the sky in amber and gold.</p>
+                        <a href="#booking" class="btn btn--primary">Reserve</a>
+                    </div>
+                </div>
+                <div class="experience-card">
+                    <img src="Kuimba%20Shiri%20Bird%20Park%20%E2%80%93%20Zimbabwe%E2%80%99s%20World%20Famous%20Bird%20Sanctuary_files/Kuimba_Shiri_Bird_Park_Peregrine_Falcon.jpg"
+                        alt="Falconry">
+                    <div class="experience-card__content">
+                        <h3>Flight of Raptors</h3><span>Daily at 11am & 3pm</span>
+                    </div>
+                </div>
+                <div class="experience-card">
+                    <img src="Kuimba%20Shiri%20Bird%20Park%20%E2%80%93%20Zimbabwe%E2%80%99s%20World%20Famous%20Bird%20Sanctuary_files/Kuimba_Shiri_Bird_Park_3.jpg"
+                        alt="Canoe">
+                    <div class="experience-card__content">
+                        <h3>Paddle Safari</h3><span>Self-guided · All Day</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stay Section -->
+    <section class="stay" id="stay">
+        <div class="container">
+            <div class="stay__layout">
+                <div class="stay__content">
+                    <span class="section-tag">The Stay</span>
+                    <h2 class="section-title">Luxury Lakeside Retreats</h2>
+                    <p>Eight exclusive chalets perched above Hippo Creek, where each morning begins with bird calls and
+                        each evening ends with spectacular sunsets.</p>
+                    <div class="stay__amenities">
+                        <div class="amenity">
+                            <svg class="amenity-icon">
+                                <use href="#icon-bed" />
+                            </svg>
+                            <span>En-suite Chalets</span>
+                        </div>
+                        <div class="amenity">
+                            <svg class="amenity-icon">
+                                <use href="#icon-sunrise" />
+                            </svg>
+                            <span>Lake Views</span>
+                        </div>
+                        <div class="amenity">
+                            <svg class="amenity-icon">
+                                <use href="#icon-dining" />
+                            </svg>
+                            <span>Lakeside Dining</span>
+                        </div>
+                        <div class="amenity">
+                            <svg class="amenity-icon">
+                                <use href="#icon-tent" />
+                            </svg>
+                            <span>Campsite</span>
+                        </div>
+                    </div>
+                    <a href="#booking" class="btn btn--primary">Book Your Retreat</a>
+                </div>
+                <div class="stay__gallery">
+                    <img src="Kuimba%20Shiri%20Bird%20Park%20%E2%80%93%20Zimbabwe%E2%80%99s%20World%20Famous%20Bird%20Sanctuary_files/Kuimba_Shiri_Bird_Park_accommodation-300x300.jpg"
+                        alt="Chalet">
+                    <img src="Kuimba%20Shiri%20Bird%20Park%20%E2%80%93%20Zimbabwe%E2%80%99s%20World%20Famous%20Bird%20Sanctuary_files/Kuimba_Shiri_Bird_Park_restaurant-300x300.jpg"
+                        alt="Restaurant">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conservation Section -->
+    <section class="conservation" id="conservation">
+        <div class="container">
+            <div class="conservation__content">
+                <span class="section-tag section-tag--light">Our Mission</span>
+                <h2 class="section-title section-title--light">Guardians of Zimbabwe's Skies</h2>
+                <p>As a registered non-profit, every visit supports our mission to protect Africa's birds of prey.</p>
+                <div class="conservation__badges">
+                    <div class="badge">
+                        <svg class="badge-svg">
+                            <use href="#icon-water" />
+                        </svg>
+                        <span>RAMSAR Site</span>
+                    </div>
+                    <div class="badge">
+                        <svg class="badge-svg">
+                            <use href="#icon-peace" />
+                        </svg>
+                        <span>Peace Park</span>
+                    </div>
+                    <div class="badge">
+                        <svg class="badge-svg">
+                            <use href="#icon-film" />
+                        </svg>
+                        <span>BBC Featured</span>
+                    </div>
+                </div>
+                <a href="https://www.gofundme.com/f/kuima-shiri-conservation-fund" target="_blank"
+                    class="btn btn--secondary">Support Conservation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="booking__layout">
+                <div class="booking__info">
+                    <span class="section-tag">Plan Your Visit</span>
+                    <h2 class="section-title">Reserve Your Experience</h2>
+                    <div class="booking__details">
+                        <div class="detail-row">
+                            <svg class="detail-icon">
+                                <use href="#icon-location" />
+                            </svg>
+                            <span>Plot 10, Lake Chivero, Norton</span>
+                        </div>
+                        <div class="detail-row">
+                            <svg class="detail-icon">
+                                <use href="#icon-phone" />
+                            </svg>
+                            <span>+263 77 299 0082</span>
+                        </div>
+                        <div class="detail-row">
+                            <svg class="detail-icon">
+                                <use href="#icon-email" />
+                            </svg>
+                            <span>birdpark@mweb.co.zw</span>
+                        </div>
+                        <div class="detail-row">
+                            <svg class="detail-icon">
+                                <use href="#icon-clock" />
+                            </svg>
+                            <span>Open Daily, Year-Round</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="booking-form" id="bookingForm">
+                    <h3>Inquire Now</h3>
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="tel" placeholder="Phone Number">
+                    <select>
+                        <option>Select Experience</option>
+                        <option>Lake Cruise</option>
+                        <option>Overnight Stay</option>
+                        <option>Private Event</option>
+                    </select>
+                    <textarea placeholder="Your Message" rows="4"></textarea>
+                    <button type="submit" class="btn btn--primary">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__main">
+                <div class="footer__brand">
+                    <h3>Kuimba Shiri</h3>
+                    <p>Where Birds Sing Freedom</p>
+                </div>
+                <div class="footer__links">
+                    <a href="https://www.facebook.com/KuimbaShiriBirdPark" target="_blank">Facebook</a>
+                    <a href="mailto:birdpark@mweb.co.zw">Email</a>
+                    <a href="https://maps.app.goo.gl/WpedkJ54MDkzjVsA7" target="_blank">Directions</a>
+                </div>
+            </div>
+            <p class="footer__copyright">© 2026 Kuimba Shiri Bird Park</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
